@@ -181,6 +181,7 @@
 
       /* plans */
       .plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; align-items: stretch; }
+      .plans.single { grid-template-columns: minmax(280px, 560px); justify-content: center; }
       @media (max-width: 900px) { .plans { grid-template-columns: 1fr; } }
       .plan { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px 26px; display: flex; flex-direction: column; }
       .plan.featured { border: 2px solid var(--accent); position: relative; }
@@ -308,7 +309,7 @@
         <a class="wordmark" href="#topo">TX<span>&nbsp;STUDIO</span></a>
         <div class="nav-links">
           <a href="#exemplos">Exemplos</a>
-          <a href="#planos">Planos</a>
+          <a href="#planos">Plano</a>
           <a href="#monte">Monte o seu</a>
           <a href="#perguntas">Perguntas</a>
         </div>
@@ -330,7 +331,7 @@
             <a class="btn btn-ghost" href="#exemplos">Ver exemplos</a>
           </div>
           <div class="hero-facts">
-            <div><strong>3 planos</strong>do simples ao completo</div>
+            <div><strong>1 plano completo</strong>tudo incluso, sem complicação</div>
             <div><strong>Sem mensalidade</strong>para manter o site no ar</div>
             <div><strong>1 link só</strong>atualizado no mesmo endereço</div>
           </div>
@@ -454,7 +455,7 @@
               <h3>Rainha da Fatia</h3>
               <p>Demonstração de vitrine para doceria: catálogo de fatias</p>
               <p>com foto e preço, e pedido montado direto para o WhatsApp</p>
-              <p>da loja. É o modelo do plano Vitrine, em versão de exemplo.</p>
+              <p>da loja. É o modelo do plano único, em versão de exemplo.</p>
               <span class="work-demo">Versão de demonstração — peça para ver ao vivo na conversa.</span>
             </div>
           </article>
@@ -465,58 +466,28 @@
     <section class="block" id="planos">
       <div class="wrap">
         <div class="sec-head reveal">
-          <h2>Planos e preços</h2>
+          <h2>Um plano só, completo</h2>
           <p>Preço fechado antes de começar, sem surpresa depois.</p>
-          <p>Os valores são “a partir de”: se o seu site pedir mais, eu orço antes.</p>
+          <p>Um valor só, para testar: R$ 295. Se o seu site pedir mais, eu orço antes.</p>
         </div>
-        <div class="plans">
-          <article class="plan reveal">
-            <h3>Vitrine Simples</h3>
-            <p class="for">Para ser achado, mostrar seu trabalho e receber no WhatsApp.</p>
-            <p class="price"><small>A partir de</small><strong>R$ 397</strong></p>
-            <p class="deadline">Pronto em até 5 dias úteis após você enviar o material.</p>
+        <div class="plans single">
+          <article class="plan featured reveal">
+            <span class="plan-flag">Plano único</span>
+            <h3>Site Completo</h3>
+            <p class="for">Tudo que o seu negócio precisa, num site só.</p>
+            <p class="price"><small>A partir de</small><strong>R$ 295</strong></p>
+            <p class="deadline">Pronto em até 10 dias úteis após você enviar o material.</p>
             <ul>
               <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.5 6 12 14 3.5" fill="none" stroke="#e85d10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Página única, feita primeiro para o celular</li>
               <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.5 6 12 14 3.5" fill="none" stroke="#e85d10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Catálogo ou galeria com as suas fotos</li>
               <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.5 6 12 14 3.5" fill="none" stroke="#e85d10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Botão de WhatsApp que funciona em qualquer aparelho</li>
-              <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.5 6 12 14 3.5" fill="none" stroke="#e85d10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Endereço, Instagram e horário do seu negócio</li>
-              <li class="no"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>Agendamento e carrinho de pedidos</li>
-              <li class="no"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>Painel para você editar sozinho</li>
-            </ul>
-            <button class="btn btn-ghost" type="button" data-plan="1">Quero esse plano</button>
-          </article>
-
-          <article class="plan featured reveal">
-            <span class="plan-flag">Mais pedido</span>
-            <h3>Agendamento ou Pedido</h3>
-            <p class="for">Para o cliente já chegar com o serviço escolhido ou o pedido montado.</p>
-            <p class="price"><small>A partir de</small><strong>R$ 797</strong></p>
-            <p class="deadline">Pronto em até 7 dias úteis após você enviar o material.</p>
-            <ul>
-              <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.5 6 12 14 3.5" fill="none" stroke="#e85d10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Tudo do plano Vitrine Simples</li>
               <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.5 6 12 14 3.5" fill="none" stroke="#e85d10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Agendamento em etapas: serviço, data e horário</li>
               <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.5 6 12 14 3.5" fill="none" stroke="#e85d10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Ou catálogo com carrinho e pedido pelo WhatsApp</li>
               <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.5 6 12 14 3.5" fill="none" stroke="#e85d10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Total e duração do atendimento calculados</li>
-              <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.5 6 12 14 3.5" fill="none" stroke="#e85d10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Galeria dos seus trabalhos</li>
-              <li class="no"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>Painel para você editar sozinho</li>
-            </ul>
-            <button class="btn btn-accent" type="button" data-plan="2">Quero esse plano</button>
-          </article>
-
-          <article class="plan reveal">
-            <h3>Site + Painel do Dono</h3>
-            <p class="for">Para mudar preço, produto e serviço sozinho, sem depender de ninguém.</p>
-            <p class="price"><small>A partir de</small><strong>R$ 1.297</strong></p>
-            <p class="deadline">Pronto em até 10 dias úteis após você enviar o material.</p>
-            <ul>
-              <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.5 6 12 14 3.5" fill="none" stroke="#e85d10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Tudo do plano Agendamento ou Pedido</li>
-              <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.5 6 12 14 3.5" fill="none" stroke="#e85d10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Área do dono com chave e senha</li>
-              <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.5 6 12 14 3.5" fill="none" stroke="#e85d10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Adicionar, editar e remover produtos ou serviços</li>
-              <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.5 6 12 14 3.5" fill="none" stroke="#e85d10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mudar preço, promoção, foto, descrição e estoque</li>
-              <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.5 6 12 14 3.5" fill="none" stroke="#e85d10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Explicação rápida de como usar o painel</li>
+              <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.5 6 12 14 3.5" fill="none" stroke="#e85d10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Área do dono com chave e senha, para mudar preço, produto e serviço sozinho</li>
               <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.5 6 12 14 3.5" fill="none" stroke="#e85d10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>30 dias de correção de erros após a entrega</li>
             </ul>
-            <button class="btn btn-ghost" type="button" data-plan="3">Quero esse plano</button>
+            <button class="btn btn-accent" type="button" data-plan="1">Quero esse plano</button>
           </article>
         </div>
         <p class="plans-note">
@@ -531,8 +502,8 @@
       <div class="wrap">
         <div class="sec-head reveal">
           <h2>Monte o seu pedido</h2>
-          <p>Responda três perguntas rápidas e eu já te digo qual plano</p>
-          <p>combina com o seu negócio — com a mensagem pronta para enviar.</p>
+          <p>Responda três perguntas rápidas e eu já deixo</p>
+          <p>a mensagem pronta para enviar.</p>
         </div>
         <div class="builder reveal">
           <h3>1. Qual é o seu tipo de negócio?</h3>
@@ -546,7 +517,7 @@
 
           <div class="builder-result" id="resultado" aria-live="polite">
             <div class="rec">
-              <span>Plano indicado:</span>
+              <span>Plano:</span>
               <strong id="rec-nome"></strong>
               <span class="rec-price" id="rec-preco"></span>
               <p id="rec-motivo"></p>
@@ -570,7 +541,7 @@
         <div class="faq">
           <details class="reveal">
             <summary>Quanto tempo leva para o site ficar pronto?</summary>
-            <p>Depende do plano: até 5 dias úteis na Vitrine Simples, 7 no Agendamento ou Pedido e 10 no Site + Painel do Dono. O prazo começa a contar quando você me envia o material completo: fotos, preços e informações do negócio.</p>
+            <p>Até 10 dias úteis. O prazo começa a contar quando você me envia o material completo: fotos, preços e informações do negócio.</p>
           </details>
           <details class="reveal">
             <summary>Preciso ter fotos e preços prontos?</summary>
@@ -582,7 +553,7 @@
           </details>
           <details class="reveal">
             <summary>E se eu quiser mudar um preço ou serviço depois?</summary>
-            <p>No plano Site + Painel do Dono, você muda sozinho, na hora, pela sua área do dono. Nos outros planos, você me chama e eu faço a alteração para você, combinando o valor antes.</p>
+            <p>Você muda sozinho, na hora, pela sua área do dono. Se preferir, me chama que eu faço a alteração para você, combinando o valor antes.</p>
           </details>
           <details class="reveal">
             <summary>O site é meu? O link muda depois?</summary>
@@ -618,7 +589,7 @@
         <span><strong>TX Studio</strong> — sites para pequenos negócios</span>
         <span>
           <a href="#exemplos">Exemplos</a> ·
-          <a href="#planos">Planos</a> ·
+          <a href="#planos">Plano</a> ·
           <a href="#monte">Monte o seu</a>
         </span>
       </div>
@@ -645,9 +616,7 @@
           { id: "nao", label: "Não, pode deixar com você" }
         ];
         var PLANOS = {
-          1: { nome: "Vitrine Simples", preco: "a partir de R$ 397" },
-          2: { nome: "Agendamento ou Pedido", preco: "a partir de R$ 797" },
-          3: { nome: "Site + Painel do Dono", preco: "a partir de R$ 1.297" }
+          1: { nome: "Site Completo", preco: "a partir de R$ 295" }
         };
 
         var state = { tipo: null, objetivo: null, edita: null, planoForcado: null };
@@ -677,15 +646,11 @@
         buildGroup("grp-edita", EDITA, "edita", function (e) { return e.label; });
 
         function recommend() {
-          if (state.edita && state.edita.id === "sim") return 3;
-          if (state.objetivo && (state.objetivo.id === "agendamento" || state.objetivo.id === "pedido")) return 2;
           return 1;
         }
 
         function motivoTexto(plano) {
-          if (plano === 3) return "Você quer editar preços e produtos sozinho: o painel do dono resolve isso, sem depender de ninguém a cada mudança.";
-          if (plano === 2) return "Seu cliente precisa agir no site — agendar ou montar o pedido — e não só olhar. Esse plano já entrega isso pronto.";
-          return "Para mostrar seu trabalho e receber o cliente no WhatsApp, a vitrine resolve bem e é o caminho mais rápido e barato.";
+          return "Um plano só, com tudo: vitrine, agendamento ou pedido, e painel do dono para você mudar preço e produto sozinho.";
         }
 
         function update() {
@@ -698,7 +663,7 @@
           document.getElementById("rec-nome").textContent = p.nome;
           document.getElementById("rec-preco").textContent = p.preco;
           document.getElementById("rec-motivo").textContent = state.planoForcado
-            ? "Você escolheu esse plano direto nos preços. Se quiser, responda as perguntas acima que eu confirmo se ele é o ideal para o seu caso."
+            ? "Você escolheu o plano único direto na lista de preços."
             : motivoTexto(plano);
 
           var tipoTxt = state.tipo ? state.tipo.toLowerCase() : "um negócio";
