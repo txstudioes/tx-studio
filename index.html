@@ -258,7 +258,48 @@
       .foot-in a { font-weight: 600; text-decoration: none; padding: 8px 0; display: inline-block; }
       .foot-in a:hover { color: var(--accent); }
 
-      .reveal { opacity: 1; }
+      /* ---------- animações ---------- */
+      @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(22px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes floatLogo {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+      }
+      @keyframes glowPulse {
+        0%, 100% { box-shadow: 0 0 0 0 rgba(232, 93, 16, .35); }
+        50% { box-shadow: 0 0 0 8px rgba(232, 93, 16, 0); }
+      }
+      .hero h1 { animation: fadeUp .7s ease both; }
+      .hero p.lead { animation: fadeUp .7s ease .1s both; }
+      .hero-ctas { animation: fadeUp .7s ease .2s both; }
+      .hero-facts { animation: fadeUp .7s ease .3s both; }
+      .hero-logo { animation: fadeUp .8s ease .15s both; }
+      .hero-logo img { animation: floatLogo 6s ease-in-out 1s infinite; }
+      .btn { transition: background .15s ease, transform .15s ease, box-shadow .2s ease; }
+      .btn:hover { transform: translateY(-2px); box-shadow: 0 10px 22px rgba(0, 0, 0, .18); }
+      .btn:active { transform: scale(.98); }
+      .plan.featured { animation: glowPulse 3s ease-in-out 1.5s infinite; }
+      .step, .work, .plan { transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
+      .step:hover, .work:hover, .plan:hover { transform: translateY(-4px); box-shadow: 0 16px 34px rgba(0, 0, 0, .12); }
+      .plan:hover { border-color: var(--accent); }
+      .work:hover .phone { transform: translateY(-4px) rotate(-1deg); }
+      .phone { transition: transform .3s ease; }
+      .chips span { transition: transform .2s ease, border-color .2s ease; }
+      .chips span:hover { transform: translateY(-2px); border-color: var(--accent); }
+      .opt { transition: border-color .15s ease, background .15s ease, transform .15s ease; }
+      .opt:hover { transform: translateY(-1px); }
+      .nav-cta { transition: background .15s ease, transform .15s ease; }
+      .nav-cta:hover { transform: translateY(-1px); }
+
+      /* ---------- revelar ao rolar ---------- */
+      .reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
+      .reveal.visible { opacity: 1; transform: translateY(0); }
+      @media (prefers-reduced-motion: reduce) {
+        .reveal { opacity: 1; transform: none; transition: none; }
+        .hero-logo img, .plan.featured { animation: none; }
+      }
     </style>
   </head>
   <body>
@@ -388,7 +429,7 @@
             </div>
             <div class="work-body">
               <span class="work-tag">Barbearia</span>
-              <h3>Marcos Barber</h3>
+              <h3>Marcos Barbearia</h3>
               <p>Agendamento em etapas: o cliente escolhe os serviços,</p>
               <p>a data e o horário, e o pedido chega pronto para o barbeiro</p>
               <p>confirmar. Tem ainda área própria para ele mexer nos serviços.</p>
@@ -700,6 +741,28 @@
           document.body.appendChild(ta); ta.select();
           try { document.execCommand("copy"); } catch (e) { /* clipboard unavailable */ }
           document.body.removeChild(ta);
+        }
+
+        /* ---------- revelar ao rolar ---------- */
+        var revealEls = document.querySelectorAll(".reveal");
+        if (reduced || !("IntersectionObserver" in window)) {
+          revealEls.forEach(function (el) { el.classList.add("visible"); });
+        } else {
+          var observer = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (!entry.isIntersecting) return;
+              var el = entry.target;
+              var siblings = Array.prototype.filter.call(
+                el.parentNode ? el.parentNode.children : [],
+                function (child) { return child.classList && child.classList.contains("reveal"); }
+              );
+              var index = siblings.indexOf(el);
+              el.style.transitionDelay = (index > 0 ? index * 90 : 0) + "ms";
+              el.classList.add("visible");
+              observer.unobserve(el);
+            });
+          }, { threshold: 0.15, rootMargin: "0px 0px -40px 0px" });
+          revealEls.forEach(function (el) { observer.observe(el); });
         }
       })();
     </script>
