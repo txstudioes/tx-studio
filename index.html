@@ -705,10 +705,15 @@
           return "um";
         }
 
-        /* plan card button scrolls to the builder */
+        /* plan card button: WhatsApp + n8n flow */
+        var WHATSAPP_NUMERO = "5527997093469"; /* número do Lucas com DDD, só dígitos */
         document.getElementById("btn-quero-plano").addEventListener("click", function () {
-          document.getElementById("monte").scrollIntoView({ behavior: reduced ? "auto" : "smooth" });
-        });
+          if (WHATSAPP_NUMERO) {
+            var texto = "Oi! Me interessei pelo plano Site Completo (a partir de R$ 295). Pode me passar os próximos passos?";
+            window.open("https://wa.me/" + WHATSAPP_NUMERO + "?text=" + encodeURIComponent(texto), "_blank");
+          } else {
+            document.getElementById("monte").scrollIntoView({ behavior: reduced ? "auto" : "smooth" });
+          }
         });
 
         /* copy message */
