@@ -39,7 +39,7 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *,*::before,*::after{animation:none!important;transition:none!important} .reveal{opacity:1!important;transform:none!important} }
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *,*::before,*::after{animation:none!important;transition:none!important} .reveal{opacity:1!important;transform:none!important} .marquee-track{animation:scrollX 22s linear infinite!important} }
 body{margin:0;font-family:var(--font-body);background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));overflow-x:hidden}
 img{max-width:100%;display:block}
 a{color:inherit}
@@ -107,7 +107,7 @@ button,[role="button"],a.btn{min-height:44px}
 
 /* marquee */
 .marquee{background:var(--dark);color:var(--dark-ink);overflow:hidden;padding:18px 0}
-.marquee-track{display:flex;gap:0;width:max-content;animation:scrollX 28s linear infinite}
+.marquee-track{display:flex;gap:0;width:max-content;animation:scrollX 22s linear infinite;will-change:transform}
 .marquee:hover .marquee-track{animation-play-state:paused}
 .marquee-track span{display:inline-flex;align-items:center;gap:22px;padding-right:22px;font-family:var(--font-display);font-weight:700;font-size:.95rem;white-space:nowrap}
 .marquee-track span::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);flex:none}
