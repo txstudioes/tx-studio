@@ -84,7 +84,8 @@ button,[role="button"],a.btn{min-height:44px}
 .stats strong .num{font-variant-numeric:tabular-nums}
 
 /* hero visual - phones with parallax/tilt */
-.hero-visual{position:relative;display:flex;justify-content:center;perspective:1100px;min-height:380px}
+.hero-visual{position:relative;display:flex;justify-content:center;align-items:center}
+.hero-video{position:relative;z-index:1;width:min(560px,100%);aspect-ratio:16/9;object-fit:cover;border-radius:24px;border:1px solid var(--line);box-shadow:var(--shadow-lg);background:#052e22}
 .hero-visual::before{content:"";position:absolute;width:340px;height:340px;border-radius:50%;background:var(--accent-soft);top:50%;left:50%;transform:translate(-50%,-50%)}
 .phones{position:relative;width:min(420px,92vw);height:430px;transform-style:preserve-3d;transition:transform .35s ease}
 .phone-card{position:absolute;width:172px;border-radius:26px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow-lg);overflow:hidden;will-change:transform}
@@ -303,23 +304,10 @@ footer{padding:28px 0 40px}
         <div><strong><span class="num" data-count="1">1</span> link só</strong>atualizado no mesmo endereço</div>
       </div>
     </div>
-    <div class="hero-visual" aria-hidden="true">
-      <div class="phones" id="phones">
-        <div class="phone-card phone-a" data-depth="14">
-          <div class="ph-head" style="background:#9b0c0c">BHRISA</div>
-          <div class="ph-body"><div class="ph-grid"><div class="ph-cell"></div><div class="ph-cell"></div><div class="ph-cell"></div><div class="ph-cell"></div></div><div class="ph-pill" style="background:#9b0c0c"></div></div>
-        </div>
-        <div class="phone-card phone-b" data-depth="26">
-          <div class="ph-head" style="background:#141414">Marcos Barbearia</div>
-          <div class="ph-body"><div class="ph-bar"></div><div class="ph-bar s"></div><div class="ph-bar"></div><div class="ph-pill" style="background:#c9a227"></div></div>
-        </div>
-        <div class="phone-card phone-c" data-depth="8">
-          <div class="ph-head" style="background:#e2799b">Rainha da Fatia</div>
-          <div class="ph-body"><div class="ph-grid"><div class="ph-cell"></div><div class="ph-cell"></div></div><div class="ph-pill" style="background:#e2799b"></div></div>
-        </div>
-        <div class="float-chip chip1">⚡ Rápido no celular<small>feito primeiro pro telefone</small></div>
-        <div class="float-chip chip2">💬 Pedido no WhatsApp<small>sem mensalidade</small></div>
-      </div>
+    <div class="hero-visual">
+      <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="tx-promo-poster.jpg" aria-label="Vídeo da TX Studio mostrando vitrines de pequenos negócios no computador e no celular">
+        <source src="tx-promo.mp4" type="video/mp4">
+      </video>
     </div>
   </div>
 </header>
@@ -559,24 +547,17 @@ function animateCount(el){
 var cio=new IntersectionObserver(function(entries){ entries.forEach(function(e){ if(e.isIntersecting){ animateCount(e.target); cio.unobserve(e.target); } }); },{threshold:.6});
 document.querySelectorAll("[data-count]").forEach(function(el){ if(reduced){el.textContent=el.getAttribute("data-count")} else cio.observe(el); });
 
-/* ---- hero parallax + mouse tilt ---- */
-var phones=document.getElementById("phones");
-if(finePointer && !reduced){
+/* ---- hero video tilt ---- */
+var heroVideo=document.querySelector(".hero-video");
+if(heroVideo && finePointer && !reduced){
   var hero=document.querySelector(".hero");
+  heroVideo.style.transition="transform .35s ease";
   hero.addEventListener("mousemove",function(ev){
     var r=hero.getBoundingClientRect();
     var x=(ev.clientX-r.left)/r.width-.5, y=(ev.clientY-r.top)/r.height-.5;
-    phones.style.transform="rotateY("+(x*10)+"deg) rotateX("+(-y*8)+"deg)";
-    document.querySelectorAll(".phone-card").forEach(function(card){
-      var d=parseFloat(card.getAttribute("data-depth"))||10;
-      card.style.translate=(x*d)+"px "+(y*d)+"px";
-    });
+    heroVideo.style.transform="perspective(1100px) rotateY("+(x*6)+"deg) rotateX("+(-y*5)+"deg)";
   });
-  hero.addEventListener("mouseleave",function(){ phones.style.transform=""; document.querySelectorAll(".phone-card").forEach(function(c){c.style.translate=""}); });
-  window.addEventListener("scroll",function(){
-    var y=window.scrollY;
-    if(y<700){ document.querySelector(".phone-b").style.marginTop=(-y*0.04)+"px"; document.querySelector(".phone-a").style.marginTop=(y*0.025)+"px"; }
-  },{passive:true});
+  hero.addEventListener("mouseleave",function(){ heroVideo.style.transform=""; });
 }
 
 /* ---- card 3D tilt (biblioteca) ---- */
