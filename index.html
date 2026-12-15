@@ -4,9 +4,20 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<meta name="description" content="TX Studio — Sites para pequenos negócios: vitrine, catálogo, agendamento e pedido direto no WhatsApp. Bonito, rápido no celular e sem mensalidade." />
+<meta name="description" content="TX Studio — Sites para pequenos negócios: vitrine, catálogo, agendamento e pedido direto no WhatsApp. Em breve, Kora: sistema de agenda e catálogo afiliado à TX Studio, a partir de R$ 99,90/mês." />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="TX Studio" />
+<meta property="og:title" content="TX Studio — Sites para pequenos negócios" />
+<meta property="og:description" content="Vitrine, catálogo, agendamento e pedido direto no WhatsApp. Em breve, Kora: agenda e catálogo para pequenos negócios, afiliada à TX Studio." />
+<meta property="og:url" content="https://txstudioes.github.io/tx-studio/" />
+<meta property="og:image" content="https://txstudioes.github.io/tx-studio/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="canonical" href="https://txstudioes.github.io/tx-studio/" />
 <link rel="icon" href="data:," />
 <title>TX Studio — Sites para pequenos negócios</title>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"TX Studio","description":"Sites para pequenos negócios: vitrine, catálogo, agendamento e pedido direto no WhatsApp.","url":"https://txstudioes.github.io/tx-studio/","logo":"https://txstudioes.github.io/tx-studio/logo-tx-studio.webp","address":{"@type":"PostalAddress","addressLocality":"Serra","addressRegion":"ES","addressCountry":"BR"},"sameAs":["https://www.instagram.com/lctx_santos"],"subOrganization":{"@type":"Organization","name":"Kora","description":"Sistema de agenda e catálogo para pequenos negócios, afiliado à TX Studio. Em breve."},"makesOffer":{"@type":"Offer","itemOffered":{"@type":"SoftwareApplication","name":"Kora","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"Agenda e catálogo para pequenos negócios: vitrine própria de cada empresa, agendamento e pedido online, painel do dono, códigos promocionais e perfil do cliente. Em breve."},"availability":"https://schema.org/PreOrder","priceSpecification":[{"@type":"UnitPriceSpecification","price":"99.90","priceCurrency":"BRL","unitText":"mês"},{"@type":"UnitPriceSpecification","price":"999.00","priceCurrency":"BRL","unitText":"ano"}]}}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -225,6 +236,36 @@ footer{padding:28px 0 40px}
 .foot-in a:hover{color:var(--accent)}
 .wa-float{position:fixed;right:16px;bottom:calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:55;width:58px;height:58px;border-radius:50%;background:#1faa55;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 32px rgba(0,0,0,.28);text-decoration:none}
 .wa-float:hover{background:#178a44}
+
+/* kora (afiliada TX Studio, em breve) */
+.kora{--kora:#6d28d9;--kora2:#8b5cf6;--kora-soft:#f1eafd}
+@media (prefers-color-scheme: dark){.kora{--kora-soft:#221239}}
+.kora .kicker{color:var(--kora)}
+.kora-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:36px 32px;box-shadow:var(--shadow);display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center}
+@media(max-width:860px){.kora-card{grid-template-columns:1fr;padding:28px 22px;gap:26px}}
+.kora-elo{display:flex;align-items:center;justify-content:center;gap:0;margin-bottom:20px}
+.kora-elo .ring{width:118px;height:118px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-weight:800;font-size:1.02rem;text-align:center;line-height:1.15;padding:12px}
+.kora-elo .ring-tx{border:3px solid var(--accent);color:var(--accent);background:var(--accent-soft)}
+.kora-elo .ring-kora{border:3px solid var(--kora);color:var(--kora);background:var(--kora-soft);margin-left:-26px}
+.kora-elo .link-dot{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--kora));color:#fff;display:flex;align-items:center;justify-content:center;margin:0 -17px;z-index:2;flex:none;box-shadow:var(--shadow)}
+.kora-soon{display:inline-flex;align-items:center;gap:8px;background:var(--kora);color:#fff;border-radius:999px;padding:7px 14px;font-size:.82rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase}
+.kora h3{font-family:var(--font-display);font-weight:800;font-size:clamp(1.5rem,3.2vw,2rem);line-height:1.12;letter-spacing:-.02em;margin:16px 0 12px}
+.kora h3 em{font-style:normal;color:var(--kora)}
+.kora p{margin:0 0 14px;color:var(--ink2);font-size:1rem}
+.kora ul{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:9px}
+.kora li{display:flex;gap:9px;font-size:.97rem;color:var(--ink2);line-height:1.45}
+.kora li svg{flex:none;margin-top:3px}
+.kora-prices{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:480px){.kora-prices{grid-template-columns:1fr}}
+.kora-price{border:2px solid var(--line);border-radius:var(--radius-sm);padding:20px}
+.kora-price.best{border-color:var(--kora);background:var(--kora-soft)}
+.kora-price small{display:block;font-weight:800;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.kora-price.best small{color:var(--kora)}
+.kora-price strong{font-family:var(--font-display);font-size:1.85rem;font-weight:800;letter-spacing:-.02em}
+.kora-price span{display:block;color:var(--ink2);font-size:.92rem;margin-top:2px}
+.kora-note{font-size:.92rem;color:var(--muted);margin:16px 0 20px}
+.btn-kora{background:var(--kora);color:#fff;box-shadow:0 12px 28px rgba(109,40,217,.30)}
+.btn-kora:hover{background:#5b21b6;transform:translateY(-2px)}
 </style>
 </head>
 <body>
@@ -233,7 +274,7 @@ footer{padding:28px 0 40px}
   <div class="wrap nav-in">
     <a class="wordmark" href="#topo"><i aria-hidden="true"></i>TX<span>&nbsp;STUDIO</span></a>
     <div class="nav-links">
-      <a href="#exemplos">Exemplos</a><a href="#planos">Planos</a><a href="#monte">Monte o seu</a><a href="#perguntas">Perguntas</a>
+      <a href="#exemplos">Exemplos</a><a href="#planos">Planos</a><a href="#kora">Kora</a><a href="#monte">Monte o seu</a><a href="#perguntas">Perguntas</a>
     </div>
     <a class="nav-cta" href="#contato">Quero um site</a>
   </div>
@@ -352,7 +393,51 @@ footer{padding:28px 0 40px}
   </div>
 </section>
 
-<section class="block alt" id="monte">
+<section class="block alt kora" id="kora">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Novidade chegando</span>
+      <h2>TX Studio + Kora, uma equipe só</h2>
+      <p>A Kora é o sistema afiliado à TX Studio. O site é nosso, o sistema é da nossa parceira, e a gente deixa tudo ligado para você.</p>
+    </div>
+    <div class="kora-card reveal">
+      <div>
+        <div class="kora-elo" aria-hidden="true">
+          <span class="ring ring-tx">TX<br />Studio</span>
+          <span class="link-dot"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M10 14a5 5 0 0 0 7.1 0l2.8-2.8a5 5 0 0 0-7-7.1L11.4 5.6"/><path d="M14 10a5 5 0 0 0-7.1 0L4.1 12.8a5 5 0 0 0 7 7.1l1.5-1.5"/></svg></span>
+          <span class="ring ring-kora">Kora</span>
+        </div>
+        <span class="kora-soon">Em breve</span>
+        <h3>Agenda e catálogo do seu negócio, <em>num sistema só</em></h3>
+        <p>A Kora está chegando para cuidar do dia a dia da sua empresa: cada negócio com a sua vitrine própria, o cliente agenda ou pede online, e você acompanha tudo pelo painel do dono.</p>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.5 6 12 14 3.5" fill="none" stroke="#6d28d9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Vitrine própria da sua empresa, com a sua cor e as suas fotos</li>
+          <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.5 6 12 14 3.5" fill="none" stroke="#6d28d9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Agendamento e pedido online, com confirmação pelo WhatsApp</li>
+          <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.5 6 12 14 3.5" fill="none" stroke="#6d28d9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Painel do dono para mudar produto, serviço, preço e horário sozinho</li>
+          <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.5 6 12 14 3.5" fill="none" stroke="#6d28d9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Códigos promocionais e perfil do cliente com últimas compras</li>
+        </ul>
+      </div>
+      <div>
+        <div class="kora-prices">
+          <div class="kora-price">
+            <small>Plano mensal</small>
+            <strong>R$ 99,90</strong>
+            <span>por mês, por empresa</span>
+          </div>
+          <div class="kora-price best">
+            <small>Plano anual</small>
+            <strong>R$ 999</strong>
+            <span>por ano, equivale a 2 meses grátis</span>
+          </div>
+        </div>
+        <p class="kora-note">A Kora é uma assinatura do sistema, separada da construção do site. O Site Completo continua a partir de R$ 295, sem mensalidade para manter o site no ar.</p>
+        <a class="btn btn-kora" href="https://wa.me/5527997903469?text=Oi!%20Quero%20entrar%20na%20lista%20de%20espera%20da%20Kora." target="_blank" rel="noopener">Entrar na lista de espera</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="monte">
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="kicker">Monte o seu</span>
@@ -380,7 +465,7 @@ footer{padding:28px 0 40px}
   </div>
 </section>
 
-<section class="block" id="perguntas">
+<section class="block alt" id="perguntas">
   <div class="wrap">
     <div class="sec-head reveal"><span class="kicker">Dúvidas</span><h2>Perguntas frequentes</h2></div>
     <div class="faq">
@@ -389,7 +474,7 @@ footer{padding:28px 0 40px}
       <details class="reveal"><summary>O site funciona no celular?</summary><p>Sim. A maioria dos seus clientes vai entrar pelo celular, vindo do Instagram — então o site é feito pensando primeiro no celular, e funciona também no computador.</p></details>
       <details class="reveal"><summary>E se eu quiser mudar um preço ou serviço depois?</summary><p>No plano Site Completo, você muda sozinho, na hora, pela sua área do dono. Se preferir, você me chama e eu faço a alteração para você, combinando o valor antes.</p></details>
       <details class="reveal"><summary>O site é meu? O link muda depois?</summary><p>O site é do seu negócio e o link é um só: quando algo muda, atualiza no mesmo endereço, sem você precisar trocar o link da bio nem avisar os clientes.</p></details>
-      <details class="reveal"><summary>Preciso pagar mensalidade?</summary><p>Não. No modelo atual, você paga só a criação do site. Se um dia quiser um domínio próprio (tipo www.seunegocio.com.br), ele custa cerca de R$ 40 por ano e fica registrado no seu nome.</p></details>
+      <details class="reveal"><summary>Preciso pagar mensalidade?</summary><p>Para o site, não: você paga só a criação. Se um dia quiser um domínio próprio (tipo www.seunegocio.com.br), ele custa cerca de R$ 40 por ano e fica registrado no seu nome. A Kora, nosso sistema de agenda e catálogo que está chegando, é uma assinatura separada e opcional, a partir de R$ 99,90 por mês.</p></details>
     </div>
   </div>
 </section>
@@ -414,7 +499,7 @@ footer{padding:28px 0 40px}
 <footer>
   <div class="wrap foot-in">
     <span><strong>TX Studio</strong> — sites para pequenos negócios</span>
-    <span><a href="#exemplos">Exemplos</a> · <a href="#planos">Planos</a> · <a href="#monte">Monte o seu</a> · <a href="#perguntas">Perguntas</a></span>
+    <span><a href="#exemplos">Exemplos</a> · <a href="#planos">Planos</a> · <a href="#kora">Kora (em breve)</a> · <a href="#monte">Monte o seu</a> · <a href="#perguntas">Perguntas</a></span>
   </div>
 </footer>
 
