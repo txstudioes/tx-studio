@@ -4,19 +4,25 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<meta name="description" content="TX Studio — Sites para pequenos negócios: vitrine, catálogo, agendamento e pedido direto no WhatsApp. Site Completo a partir de R$ 349, domínio incluído. Kora: sistema de agenda e catálogo afiliado à TX Studio, R$ 119,90/mês por empresa." />
+<meta name="description" content="TX Studio — Sites para pequenos negócios: vitrine, catálogo, agendamento e pedido direto no WhatsApp. Site Completo a partir de R$ 349, domínio incluído. Kora: sistema de agenda e catálogo afiliado à TX Studio, R$ 124,90/mês ou R$ 1.124,90/ano por empresa." />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="TX Studio" />
 <meta property="og:title" content="TX Studio — Sites para pequenos negócios" />
 <meta property="og:description" content="Vitrine, catálogo, agendamento e pedido direto no WhatsApp. Site Completo a partir de R$ 349, domínio incluído. Kora: agenda e catálogo para pequenos negócios, afiliada à TX Studio." />
 <meta property="og:url" content="https://txstudioes.github.io/tx-studio/" />
 <meta property="og:image" content="https://txstudioes.github.io/tx-studio/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="TX Studio" />
 <meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="TX Studio — Sites para pequenos negócios" />
+<meta name="twitter:description" content="Vitrine, catálogo, agendamento e pedido direto no WhatsApp." />
+<meta name="twitter:image" content="https://txstudioes.github.io/tx-studio/og-image.png" />
 <link rel="canonical" href="https://txstudioes.github.io/tx-studio/" />
 <link rel="icon" href="logo-tx-studio.webp" type="image/webp" />
 <title>TX Studio — Sites para pequenos negócios</title>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"TX Studio","description":"Sites para pequenos negócios: vitrine, catálogo, agendamento e pedido direto no WhatsApp. Site Completo a partir de R$ 349, domínio incluído.","url":"https://txstudioes.github.io/tx-studio/","logo":"https://txstudioes.github.io/tx-studio/logo-tx-studio.webp","address":{"@type":"PostalAddress","addressLocality":"Serra","addressRegion":"ES","addressCountry":"BR"},"sameAs":["https://www.instagram.com/lctx_santos"],"subOrganization":{"@type":"Organization","name":"Kora","description":"Sistema de agenda e catálogo para pequenos negócios, afiliado à TX Studio."},"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Site Completo","description":"Site completo para pequenos negócios com domínio próprio incluído: vitrine, catálogo ou agendamento, pedido no WhatsApp e painel do dono."},"priceSpecification":{"@type":"PriceSpecification","price":"349.00","priceCurrency":"BRL"}},{"@type":"Offer","itemOffered":{"@type":"SoftwareApplication","name":"Kora","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"Agenda e catálogo para pequenos negócios: vitrine própria de cada empresa, agendamento e pedido online, painel do dono, códigos promocionais e perfil do cliente."},"priceSpecification":[{"@type":"UnitPriceSpecification","price":"119.90","priceCurrency":"BRL","unitText":"mês"}]}]}
+{"@context":"https://schema.org","@type":"Organization","name":"TX Studio","description":"Sites para pequenos negócios: vitrine, catálogo, agendamento e pedido direto no WhatsApp. Site Completo a partir de R$ 349, domínio incluído.","url":"https://txstudioes.github.io/tx-studio/","logo":"https://txstudioes.github.io/tx-studio/logo-tx-studio.webp","address":{"@type":"PostalAddress","addressLocality":"Serra","addressRegion":"ES","addressCountry":"BR"},"sameAs":["https://www.instagram.com/lctx_santos"],"subOrganization":{"@type":"Organization","name":"Kora","description":"Sistema de agenda e catálogo para pequenos negócios, afiliado à TX Studio."},"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Site Completo","description":"Site completo para pequenos negócios com domínio próprio incluído: vitrine, catálogo ou agendamento, pedido no WhatsApp e painel do dono."},"priceSpecification":{"@type":"PriceSpecification","price":"349.00","priceCurrency":"BRL"}},{"@type":"Offer","itemOffered":{"@type":"SoftwareApplication","name":"Kora","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"Agenda e catálogo para pequenos negócios: vitrine própria de cada empresa, agendamento e pedido online, painel do dono, códigos promocionais e perfil do cliente."},"priceSpecification":[{"@type":"UnitPriceSpecification","price":"124.90","priceCurrency":"BRL","unitText":"mês"},{"@type":"UnitPriceSpecification","price":"1124.90","priceCurrency":"BRL","unitText":"ano"}]}]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -273,7 +279,7 @@ footer{padding:28px 0 40px}
 .btn-kora:hover{background:#5b21b6;transform:translateY(-2px)}
 .kora-video{grid-area:video;margin:0;justify-self:center;width:min(880px,100%);min-width:0}
 .kora-frame{background:#0b0b0f;border:1px solid rgba(139,92,246,.45);border-radius:24px;padding:8px;box-shadow:0 24px 48px rgba(76,29,149,.30)}
-.kora-frame video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center;border-radius:17px;background:#0b0b0f}
+.kora-frame video,.kora-frame img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center;border-radius:17px;background:#0b0b0f}
 .kora-video figcaption{margin-top:12px;text-align:center;font-size:.88rem;color:var(--muted)}
 </style>
 </head>
@@ -306,7 +312,7 @@ footer{padding:28px 0 40px}
       </div>
     </div>
     <div class="hero-visual">
-      <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="tx-promo-poster.jpg" aria-label="Vídeo da TX Studio mostrando vitrines de pequenos negócios no computador e no celular">
+      <video class="hero-video" width="1280" height="720" autoplay muted loop playsinline preload="metadata" poster="tx-promo-poster.jpg" aria-label="Vídeo da TX Studio mostrando vitrines de pequenos negócios no computador e no celular">
         <source src="tx-promo.mp4" type="video/mp4">
       </video>
     </div>
@@ -416,20 +422,25 @@ footer{padding:28px 0 40px}
       </div>
       <figure class="kora-video">
         <div class="kora-frame">
-          <video id="koraPromo" src="kora-promo.mp4" poster="kora-promo-poster.jpg" width="1280" height="720" autoplay muted loop playsinline controls preload="metadata" aria-label="Vídeo de promoção da Kora, sistema de agenda e catálogo afiliado à TX Studio"></video>
+          <img src="kora-promo-poster.jpg" width="720" height="405" alt="Kora, sistema de agenda e catálogo afiliado à TX Studio" loading="lazy">
         </div>
-        <figcaption>Conheça a Kora em 10 segundos</figcaption>
+        <figcaption>Kora, sistema de agenda e catálogo afiliado à TX Studio</figcaption>
       </figure>
       <div class="kora-side">
         <div class="kora-prices">
           <div class="kora-price">
             <small>Plano mensal</small>
-            <strong>R$ 119,90</strong>
+            <strong>R$ 124,90</strong>
             <span>por mês, por empresa</span>
           </div>
+          <div class="kora-price">
+            <small>Plano anual</small>
+            <strong>R$ 1.124,90</strong>
+            <span>por ano, por empresa</span>
+          </div>
         </div>
-        <p class="kora-note">A Kora é uma assinatura do sistema, separada da construção do site. O Site Completo continua a partir de R$ 349, domínio incluído, sem mensalidade para manter o site no ar.</p>
-        <a class="btn btn-kora" href="https://wa.me/5527997903469?text=Oi!%20Quero%20conhecer%20a%20Kora." target="_blank" rel="noopener">Conhecer a Kora</a>
+        <p class="kora-note">Fazendo a conta: 12 meses no plano mensal somam R$ 1.498,80; no anual você paga R$ 1.124,90 e economiza R$ 373,90, cerca de 3 meses de desconto. A Kora é uma assinatura do sistema, separada da construção do site. O Site Completo continua a partir de R$ 349, domínio incluído, sem mensalidade para manter o site no ar.</p>
+        <a class="btn btn-kora" href="https://wa.me/5527997903469?text=Oi!%20Quero%20saber%20quando%20a%20Kora%20abrir%20para%20novas%20empresas." target="_blank" rel="noopener">Quero saber quando abrir</a>
       </div>
     </div>
   </div>
@@ -472,7 +483,7 @@ footer{padding:28px 0 40px}
       <details class="reveal"><summary>O site funciona no celular?</summary><p>Sim. A maioria dos seus clientes vai entrar pelo celular, vindo do Instagram — então o site é feito pensando primeiro no celular, e funciona também no computador.</p></details>
       <details class="reveal"><summary>E se eu quiser mudar um preço ou serviço depois?</summary><p>No plano Site Completo, você muda sozinho, na hora, pela sua área do dono. Se preferir, você me chama e eu faço a alteração para você, combinando o valor antes.</p></details>
       <details class="reveal"><summary>O site é meu? O link muda depois?</summary><p>O site é do seu negócio e o link é um só: quando algo muda, atualiza no mesmo endereço, sem você precisar trocar o link da bio nem avisar os clientes.</p></details>
-      <details class="reveal"><summary>Preciso pagar mensalidade?</summary><p>Para o site, não: você paga só a criação, e o domínio próprio (tipo www.seunegocio.com.br) já vem incluído no valor, registrado no seu nome. Depois do primeiro ano, a renovação do domínio custa cerca de R$ 40 por ano. A Kora, nosso sistema de agenda e catálogo, é uma assinatura separada e opcional de R$ 119,90 por mês por empresa.</p></details>
+      <details class="reveal"><summary>Preciso pagar mensalidade?</summary><p>Para o site, não: você paga só a criação, e o domínio próprio (tipo www.seunegocio.com.br) já vem incluído no valor, registrado no seu nome. Depois do primeiro ano, a renovação do domínio custa cerca de R$ 40 por ano. A Kora, nosso sistema de agenda e catálogo, é uma assinatura separada e opcional de R$ 124,90 por mês ou R$ 1.124,90 por ano, com economia de R$ 373,90 sobre 12 meses no mensal (cerca de 3 meses de desconto), por empresa.</p></details>
     </div>
   </div>
 </section>
@@ -515,22 +526,10 @@ var finePointer = window.matchMedia("(pointer: fine)").matches;
 var track=document.getElementById("marquee");
 track.innerHTML += track.innerHTML;
 
-/* ---- vídeo da Kora: sem autoplay para quem pediu menos movimento; pausa fora da tela ---- */
+/* ---- vídeo do hero: sem autoplay para quem pediu menos movimento ---- */
 var heroVideoEl=document.querySelector(".hero-video");
 if(heroVideoEl&&(reduced||(navigator.connection&&navigator.connection.saveData))){ heroVideoEl.removeAttribute("autoplay"); heroVideoEl.pause(); }
-var koraVideo=document.getElementById("koraPromo");
-if(koraVideo){
-  if(reduced){ koraVideo.removeAttribute("autoplay"); koraVideo.pause(); }
-  else if("IntersectionObserver" in window){
-    var vio=new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        if(e.isIntersecting){ var p=koraVideo.play(); if(p&&p.catch)p.catch(function(){}); }
-        else koraVideo.pause();
-      });
-    },{threshold:.35});
-    vio.observe(koraVideo);
-  }
-}
+/* Kora: sem video por enquanto (poster/logo); nada de preco velho na tela. */
 
 /* ---- reveal: animação ligada à rolagem via CSS (animation-timeline) — sem JS escondendo conteúdo ---- */
 
