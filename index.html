@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<meta name="description" content="TX Studio — Sites para pequenos negócios: vitrine, catálogo, agendamento e pedido direto no WhatsApp. Site Completo a partir de R$ 349, domínio incluído. Kora: sistema de agenda e catálogo afiliado à TX Studio, a partir de R$ 119,90/mês." />
+<meta name="description" content="TX Studio — Sites para pequenos negócios: vitrine, catálogo, agendamento e pedido direto no WhatsApp. Site Completo a partir de R$ 349, domínio incluído. Kora: sistema de agenda e catálogo afiliado à TX Studio, R$ 119,90/mês por empresa." />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="TX Studio" />
 <meta property="og:title" content="TX Studio — Sites para pequenos negócios" />
@@ -13,10 +13,10 @@
 <meta property="og:image" content="https://txstudioes.github.io/tx-studio/og-image.png" />
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="canonical" href="https://txstudioes.github.io/tx-studio/" />
-<link rel="icon" href="data:," />
+<link rel="icon" href="logo-tx-studio.webp" type="image/webp" />
 <title>TX Studio — Sites para pequenos negócios</title>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"TX Studio","description":"Sites para pequenos negócios: vitrine, catálogo, agendamento e pedido direto no WhatsApp. Site Completo a partir de R$ 349, domínio incluído.","url":"https://txstudioes.github.io/tx-studio/","logo":"https://txstudioes.github.io/tx-studio/logo-tx-studio.webp","address":{"@type":"PostalAddress","addressLocality":"Serra","addressRegion":"ES","addressCountry":"BR"},"sameAs":["https://www.instagram.com/lctx_santos"],"subOrganization":{"@type":"Organization","name":"Kora","description":"Sistema de agenda e catálogo para pequenos negócios, afiliado à TX Studio."},"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Site Completo","description":"Site completo para pequenos negócios com domínio próprio incluído: vitrine, catálogo ou agendamento, pedido no WhatsApp e painel do dono."},"priceSpecification":{"@type":"PriceSpecification","price":"349.00","priceCurrency":"BRL"}},{"@type":"Offer","itemOffered":{"@type":"SoftwareApplication","name":"Kora","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"Agenda e catálogo para pequenos negócios: vitrine própria de cada empresa, agendamento e pedido online, painel do dono, códigos promocionais e perfil do cliente."},"availability":"https://schema.org/InStock","priceSpecification":[{"@type":"UnitPriceSpecification","price":"119.90","priceCurrency":"BRL","unitText":"mês"},{"@type":"UnitPriceSpecification","price":"1199.00","priceCurrency":"BRL","unitText":"ano"}]}]}
+{"@context":"https://schema.org","@type":"Organization","name":"TX Studio","description":"Sites para pequenos negócios: vitrine, catálogo, agendamento e pedido direto no WhatsApp. Site Completo a partir de R$ 349, domínio incluído.","url":"https://txstudioes.github.io/tx-studio/","logo":"https://txstudioes.github.io/tx-studio/logo-tx-studio.webp","address":{"@type":"PostalAddress","addressLocality":"Serra","addressRegion":"ES","addressCountry":"BR"},"sameAs":["https://www.instagram.com/lctx_santos"],"subOrganization":{"@type":"Organization","name":"Kora","description":"Sistema de agenda e catálogo para pequenos negócios, afiliado à TX Studio."},"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Site Completo","description":"Site completo para pequenos negócios com domínio próprio incluído: vitrine, catálogo ou agendamento, pedido no WhatsApp e painel do dono."},"priceSpecification":{"@type":"PriceSpecification","price":"349.00","priceCurrency":"BRL"}},{"@type":"Offer","itemOffered":{"@type":"SoftwareApplication","name":"Kora","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"Agenda e catálogo para pequenos negócios: vitrine própria de cada empresa, agendamento e pedido online, painel do dono, códigos promocionais e perfil do cliente."},"priceSpecification":[{"@type":"UnitPriceSpecification","price":"119.90","priceCurrency":"BRL","unitText":"mês"}]}]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -39,8 +39,9 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
+section[id],header[id]{scroll-margin-top:78px}
 @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *,*::before,*::after{animation:none!important;transition:none!important} .reveal{opacity:1!important;transform:none!important} .marquee-track{animation:scrollX 22s linear infinite!important} }
-body{margin:0;font-family:var(--font-body);background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));overflow-x:hidden}
+body{margin:0;font-family:var(--font-body);background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;padding-bottom:calc(88px + env(safe-area-inset-bottom,0px));overflow-x:hidden}
 img{max-width:100%;display:block}
 a{color:inherit}
 .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
@@ -207,8 +208,8 @@ section.block.alt{background:var(--bg2)}
 .rec p{width:100%;margin:2px 0 0;color:var(--ink2);font-size:.96rem}
 .msg-box{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-size:.97rem;color:var(--ink2);white-space:pre-wrap;margin:0 0 16px;line-height:1.55}
 .result-ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.btn-wa{background:#1faa55;color:#fff}
-.btn-wa:hover{background:#178a44}
+.btn-wa{background:#147a3d;color:#fff}
+.btn-wa:hover{background:#0f6631}
 .copy-feedback{font-size:.9rem;font-weight:700;color:var(--accent);min-height:1.2em}
 
 /* faq */
@@ -234,7 +235,7 @@ section.block.alt{background:var(--bg2)}
 
 footer{padding:28px 0 40px}
 .foot-in{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;justify-content:space-between;color:var(--muted);font-size:.92rem}
-.foot-in a{font-weight:700;text-decoration:none;padding:10px 2px;display:inline-block;min-height:40px}
+.foot-in a{overflow-wrap:anywhere;font-weight:700;text-decoration:none;padding:10px 2px;display:inline-block;min-height:40px}
 .foot-in a:hover{color:var(--accent)}
 .wa-float{position:fixed;right:16px;bottom:calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:55;width:58px;height:58px;border-radius:50%;background:#1faa55;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 32px rgba(0,0,0,.28);text-decoration:none}
 .wa-float:hover{background:#178a44}
@@ -259,7 +260,7 @@ footer{padding:28px 0 40px}
 .kora ul{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:9px}
 .kora li{display:flex;gap:9px;font-size:.97rem;color:var(--ink2);line-height:1.45}
 .kora li svg{flex:none;margin-top:3px}
-.kora-prices{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.kora-prices{display:grid;grid-template-columns:minmax(0,340px);justify-content:center;gap:14px}
 @media(max-width:480px){.kora-prices{grid-template-columns:1fr}}
 .kora-price{border:2px solid var(--line);border-radius:var(--radius-sm);padding:20px}
 .kora-price.best{border-color:var(--kora);background:var(--kora-soft)}
@@ -364,7 +365,7 @@ footer{padding:28px 0 40px}
       <span class="kicker">Investimento</span>
       <h2>Um plano só, completo</h2>
       <p>Preço fechado antes de começar, sem surpresa depois.</p>
-      <p>R$ 349, domínio incluído, preço fechado para o Site Completo. Se o seu site precisar de algo fora do plano, eu aviso o valor antes de começar. Nada muda sem você aprovar.</p>
+      <p>Site Completo a partir de R$ 349, domínio incluído, com o valor final fechado antes de começar. Se o seu site precisar de algo fora do plano, eu aviso o valor antes de começar. Nada muda sem você aprovar.</p>
     </div>
     <div class="plans single">
       <article class="plan featured reveal">
@@ -380,7 +381,7 @@ footer{padding:28px 0 40px}
           <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.5 6 12 14 3.5" fill="none" stroke="#059669" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Agendamento em etapas: serviço, data e horário</li>
           <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.5 6 12 14 3.5" fill="none" stroke="#059669" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Ou catálogo com carrinho e pedido pelo WhatsApp</li>
           <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.5 6 12 14 3.5" fill="none" stroke="#059669" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Total e duração do atendimento calculados</li>
-          <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.5 6 12 14 3.5" fill="none" stroke="#059669" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Área do dono com chave e senha, para mudar preço, produto e serviço sozinho</li>
+          <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8.5 6 12 14 3.5" fill="none" stroke="#059669" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Área do dono com login e senha, para mudar preço, produto e serviço sozinho</li>
         </ul>
         <button class="btn btn-accent" type="button" id="btn-quero-plano">Quero esse plano</button>
       </article>
@@ -392,7 +393,7 @@ footer{padding:28px 0 40px}
 <section class="block alt kora" id="kora">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="kicker">Novidade chegando</span>
+      <span class="kicker">Sistema parceiro</span>
       <h2>TX Studio + Kora, uma equipe só</h2>
       <p>A Kora é o sistema afiliado à TX Studio. O site é nosso, o sistema é da nossa parceira, e a gente deixa tudo ligado para você.</p>
     </div>
@@ -403,7 +404,7 @@ footer{padding:28px 0 40px}
           <span class="link-dot"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M10 14a5 5 0 0 0 7.1 0l2.8-2.8a5 5 0 0 0-7-7.1L11.4 5.6"/><path d="M14 10a5 5 0 0 0-7.1 0L4.1 12.8a5 5 0 0 0 7 7.1l1.5-1.5"/></svg></span>
           <span class="ring ring-kora">Kora</span>
         </div>
-        <span class="kora-soon">No ar</span>
+        <span class="kora-soon">Em validação</span>
         <h3>Agenda e catálogo do seu negócio, <em>num sistema só</em></h3>
         <p>A Kora cuida do dia a dia da sua empresa: cada negócio com a sua vitrine própria, o cliente agenda ou pede online, e você acompanha tudo pelo painel do dono.</p>
         <ul>
@@ -425,11 +426,6 @@ footer{padding:28px 0 40px}
             <small>Plano mensal</small>
             <strong>R$ 119,90</strong>
             <span>por mês, por empresa</span>
-          </div>
-          <div class="kora-price best">
-            <small>Plano anual</small>
-            <strong>R$ 1.199</strong>
-            <span>por ano, equivale a 2 meses grátis</span>
           </div>
         </div>
         <p class="kora-note">A Kora é uma assinatura do sistema, separada da construção do site. O Site Completo continua a partir de R$ 349, domínio incluído, sem mensalidade para manter o site no ar.</p>
@@ -476,7 +472,7 @@ footer{padding:28px 0 40px}
       <details class="reveal"><summary>O site funciona no celular?</summary><p>Sim. A maioria dos seus clientes vai entrar pelo celular, vindo do Instagram — então o site é feito pensando primeiro no celular, e funciona também no computador.</p></details>
       <details class="reveal"><summary>E se eu quiser mudar um preço ou serviço depois?</summary><p>No plano Site Completo, você muda sozinho, na hora, pela sua área do dono. Se preferir, você me chama e eu faço a alteração para você, combinando o valor antes.</p></details>
       <details class="reveal"><summary>O site é meu? O link muda depois?</summary><p>O site é do seu negócio e o link é um só: quando algo muda, atualiza no mesmo endereço, sem você precisar trocar o link da bio nem avisar os clientes.</p></details>
-      <details class="reveal"><summary>Preciso pagar mensalidade?</summary><p>Para o site, não: você paga só a criação, e o domínio próprio (tipo www.seunegocio.com.br) já vem incluído no valor, registrado no seu nome. Depois do primeiro ano, a renovação do domínio custa cerca de R$ 40 por ano. A Kora, nosso sistema de agenda e catálogo é uma assinatura separada e opcional, a partir de R$ 119,90 por mês.</p></details>
+      <details class="reveal"><summary>Preciso pagar mensalidade?</summary><p>Para o site, não: você paga só a criação, e o domínio próprio (tipo www.seunegocio.com.br) já vem incluído no valor, registrado no seu nome. Depois do primeiro ano, a renovação do domínio custa cerca de R$ 40 por ano. A Kora, nosso sistema de agenda e catálogo, é uma assinatura separada e opcional de R$ 119,90 por mês por empresa.</p></details>
     </div>
   </div>
 </section>
@@ -520,6 +516,8 @@ var track=document.getElementById("marquee");
 track.innerHTML += track.innerHTML;
 
 /* ---- vídeo da Kora: sem autoplay para quem pediu menos movimento; pausa fora da tela ---- */
+var heroVideoEl=document.querySelector(".hero-video");
+if(heroVideoEl&&(reduced||(navigator.connection&&navigator.connection.saveData))){ heroVideoEl.removeAttribute("autoplay"); heroVideoEl.pause(); }
 var koraVideo=document.getElementById("koraPromo");
 if(koraVideo){
   if(reduced){ koraVideo.removeAttribute("autoplay"); koraVideo.pause(); }
@@ -605,7 +603,7 @@ function motivoTexto(){
   if(state.edita&&state.edita.id==="nao")return "Um plano só, com tudo: vitrine, agendamento ou pedido, e eu cuido das mudanças de preço e produto para você, combinando o valor antes.";
   return "Um plano só, com tudo: vitrine, agendamento ou pedido, e painel do dono para você mudar preço e produto sozinho.";
 }
-function artigo(tipo){ if(tipo.indexOf("loja")===0||tipo.indexOf("doceria")===0||tipo.indexOf("barbearia")===0)return "uma"; return "um"; }
+function artigo(tipo){ if(tipo.indexOf("loja")===0||tipo.indexOf("doceria")===0||tipo.indexOf("barbearia")===0||tipo.indexOf("estética")===0)return "uma"; return "um"; }
 
 function update(){
   document.getElementById("p1").classList.toggle("on",!!state.tipo);
